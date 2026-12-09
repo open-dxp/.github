@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    -   name: Report a vulnerability
+        url: https://docs.opendxp.io/security/
+        about: Never report a vulnerability in an issue.
+    -   name: Community support
+        url: https://github.com/open-dxp/opendxp/discussions
+        about: Ask and answer questions in public. Leave out anything confidential.

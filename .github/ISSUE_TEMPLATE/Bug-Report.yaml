@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a bug in OpenDXP or one of its bundles
+title: "[Bug]: "
+labels: [ bug ]
+body:
+    -   type: markdown
+        attributes:
+            value: |
+                Before you report a bug, please check these points:
+
+                - The bug occurs on a [supported version](https://docs.opendxp.io/roadmap/).
+                - No issue reports it yet.
+                - It is not a vulnerability. Report a vulnerability as the [security policy](https://docs.opendxp.io/security/) describes, never in an issue.
+
+                A pull request with a fix is the fastest way to get a bug fixed. A contribution needs a signed [CLA](https://github.com/open-dxp/opendxp/blob/1.x/CLA.md).
+                We may close a report that does not meet these points.
+    -   type: input
+        attributes:
+            label: OpenDXP version
+        validations:
+            required: true
+    -   type: input
+        attributes:
+            label: Bundle version
+            description: For a bug in a bundle
+    -   type: textarea
+        attributes:
+            label: Steps to reproduce
+        validations:
+            required: true
+    -   type: textarea
+        attributes:
+            label: Actual behavior
+        validations:
+            required: true
+    -   type: textarea
+        attributes:
+            label: Expected behavior
+        validations:
+            required: true

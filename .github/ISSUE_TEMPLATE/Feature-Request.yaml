@@ -1,0 +1,16 @@
+name: Feature Request
+description: Propose a new feature
+title: "[Feature]: "
+labels: [ new feature ]
+body:
+    -   type: markdown
+        attributes:
+            value: |
+                Describe what you want to achieve and why. For a larger idea, start a [discussion](https://github.com/open-dxp/opendxp/discussions) first, so we agree on the scope before anyone writes code. The discussions are public, so leave out anything confidential.
+
+                We may close a request that an existing issue already covers, or that is not specific enough to work on.
+    -   type: textarea
+        attributes:
+            label: Feature description
+        validations:
+            required: true

@@ -1,0 +1,16 @@
+name: Improvement
+description: Propose an improvement to something that exists
+title: "[Improvement]: "
+labels: [ enhancement ]
+body:
+    -   type: markdown
+        attributes:
+            value: |
+                Describe what you want to improve and why. For a larger idea, start a [discussion](https://github.com/open-dxp/opendxp/discussions) first, so we agree on the scope before anyone writes code. The discussions are public, so leave out anything confidential.
+
+                We may close a request that an existing issue already covers, or that is not specific enough to work on.
+    -   type: textarea
+        attributes:
+            label: Improvement description
+        validations:
+            required: true
