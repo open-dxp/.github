@@ -1,6 +1,5 @@
 name: Improvement
 description: Propose an improvement to something that exists
-title: "[Improvement]: "
 labels: [ enhancement ]
 body:
     -   type: markdown
