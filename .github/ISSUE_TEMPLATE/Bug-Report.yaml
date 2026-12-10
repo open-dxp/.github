@@ -1,6 +1,5 @@
 name: Bug Report
 description: Report a bug in OpenDXP or one of its bundles
-title: "[Bug]: "
 labels: [ bug ]
 body:
     -   type: markdown
