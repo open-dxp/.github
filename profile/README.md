@@ -13,8 +13,9 @@
 ### Start a project
 
 ```bash
+  
 composer create-project open-dxp/skeleton my-project
-cd my-project
+  
 ```
 
 The [installation guide](https://docs.opendxp.io/docs/core-framework/Getting_Started/) covers Docker and your own web
