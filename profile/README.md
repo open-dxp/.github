@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://docs.opendxp.io"><img src="https://img.shields.io/badge/Documentation-E6FF2A?style=for-the-badge" alt="Documentation"></a>
-  <a href="https://docs.opendxp.io/releases"><img src="https://img.shields.io/badge/Releases-101011?style=for-the-badge" alt="Releases"></a>
-  <a href="https://docs.opendxp.io/roadmap"><img src="https://img.shields.io/badge/Roadmap-101011?style=for-the-badge" alt="Roadmap"></a>
-  <a href="https://docs.opendxp.io/security/"><img src="https://img.shields.io/badge/Security-101011?style=for-the-badge" alt="Security"></a>
-  <a href="https://github.com/orgs/open-dxp/discussions"><img src="https://img.shields.io/badge/Discussions-101011?style=for-the-badge" alt="Discussions"></a>
+  <a href="https://docs.opendxp.io"><img src="button-documentation.svg" alt="Documentation" height="36"></a>
+  <a href="https://docs.opendxp.io/releases"><img src="button-releases.svg" alt="Releases" height="36"></a>
+  <a href="https://docs.opendxp.io/roadmap"><img src="button-roadmap.svg" alt="Roadmap" height="36"></a>
+  <a href="https://docs.opendxp.io/security/"><img src="button-security.svg" alt="Security" height="36"></a>
+  <a href="https://github.com/orgs/open-dxp/discussions"><img src="button-discussions.svg" alt="Discussions" height="36"></a>
 </p>
 
 ### Start a project
