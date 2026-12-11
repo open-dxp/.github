@@ -1,35 +1,77 @@
-OpenDXP is the open source platform for digital experiences. It connects PIM, DAM, headless CMS and commerce in one
-application, built on Symfony and released under the GPLv3.
+<p align="center">
+  <a href="https://www.opendxp.io/en"><img src="banner.svg" alt="OpenDXP, the open source platform for digital experiences" width="100%"></a>
+</p>
 
-## Get started
+<p align="center">
+  <a href="https://docs.opendxp.io"><img src="https://img.shields.io/badge/Documentation-E6FF2A?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://docs.opendxp.io/releases"><img src="https://img.shields.io/badge/Releases-101011?style=for-the-badge" alt="Releases"></a>
+  <a href="https://docs.opendxp.io/roadmap"><img src="https://img.shields.io/badge/Roadmap-101011?style=for-the-badge" alt="Roadmap"></a>
+  <a href="https://docs.opendxp.io/security/"><img src="https://img.shields.io/badge/Security-101011?style=for-the-badge" alt="Security"></a>
+  <a href="https://github.com/orgs/open-dxp/discussions"><img src="https://img.shields.io/badge/Discussions-101011?style=for-the-badge" alt="Discussions"></a>
+</p>
+
+### Start a project
 
 ```bash
 composer create-project open-dxp/skeleton my-project
 ```
 
-The [documentation](https://docs.opendxp.io/docs/core-framework/Getting_Started/) covers the installation with Docker
-or on your own web server.
+The [installation guide](https://docs.opendxp.io/docs/core-framework/Getting_Started/) covers Docker and your own web
+server.
 
-- [Documentation](https://docs.opendxp.io)
-- [Releases](https://docs.opendxp.io/releases)
-- [Roadmap](https://docs.opendxp.io/roadmap): versions, their support periods and planned features
-- [Security](https://docs.opendxp.io/security/): how to report a vulnerability, and all [advisories](https://docs.opendxp.io/security/advisories)
+### Repositories
 
-## Repositories
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <b>Core</b><br>
+      <a href="https://github.com/open-dxp/opendxp">opendxp</a><br>
+      <a href="https://github.com/open-dxp/admin-bundle">admin-bundle</a><br>
+      <a href="https://github.com/open-dxp/skeleton">skeleton</a>
+    </td>
+    <td valign="top" width="33%">
+      <b>Data</b><br>
+      <a href="https://github.com/open-dxp/data-hub-bundle">data-hub-bundle</a><br>
+      <a href="https://github.com/open-dxp/data-importer-bundle">data-importer-bundle</a><br>
+      <a href="https://github.com/open-dxp/advanced-object-search-bundle">advanced-object-search-bundle</a><br>
+      <a href="https://github.com/open-dxp/object-merger-bundle">object-merger-bundle</a><br>
+      <a href="https://github.com/open-dxp/perspective-editor-bundle">perspective-editor-bundle</a><br>
+      <a href="https://github.com/open-dxp/number-sequence-generator-bundle">number-sequence-generator-bundle</a>
+    </td>
+    <td valign="top" width="33%">
+      <b>Commerce</b><br>
+      <a href="https://github.com/open-dxp/ecommerce-framework-bundle">ecommerce-framework-bundle</a><br>
+      <a href="https://github.com/open-dxp/payment-provider-unzer-bundle">payment-provider-unzer-bundle</a><br>
+      <a href="https://github.com/open-dxp/payment-provider-paypal-smart-payment-button-bundle">payment-provider-paypal-smart-payment-button-bundle</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Content and marketing</b><br>
+      <a href="https://github.com/open-dxp/web-to-print-bundle">web-to-print-bundle</a><br>
+      <a href="https://github.com/open-dxp/newsletter-bundle">newsletter-bundle</a><br>
+      <a href="https://github.com/open-dxp/personalization-bundle">personalization-bundle</a><br>
+      <a href="https://github.com/open-dxp/google-marketing-bundle">google-marketing-bundle</a><br>
+      <a href="https://github.com/open-dxp/qrcode-bundle">qrcode-bundle</a>
+    </td>
+    <td valign="top">
+      <b>Search</b><br>
+      <a href="https://github.com/open-dxp/opensearch-client-bundle">opensearch-client-bundle</a><br>
+      <a href="https://github.com/open-dxp/elasticsearch-client-bundle">elasticsearch-client-bundle</a>
+    </td>
+    <td valign="top">
+      <b>Development</b><br>
+      <a href="https://github.com/open-dxp/test-foundation">test-foundation</a><br>
+      <a href="https://github.com/open-dxp/docker-testkit">docker-testkit</a><br>
+      <a href="https://github.com/open-dxp/mate-extension">mate-extension</a><br>
+      <a href="https://github.com/open-dxp/psalm-plugin">psalm-plugin</a><br>
+      <a href="https://github.com/open-dxp/docker">docker</a><br>
+      <a href="https://github.com/open-dxp/system-info-bundle">system-info-bundle</a>
+    </td>
+  </tr>
+</table>
 
-| Area | Repositories |
-|---|---|
-| Core | [opendxp](https://github.com/open-dxp/opendxp), [admin-bundle](https://github.com/open-dxp/admin-bundle), [skeleton](https://github.com/open-dxp/skeleton) |
-| Data | [data-hub-bundle](https://github.com/open-dxp/data-hub-bundle), [data-importer-bundle](https://github.com/open-dxp/data-importer-bundle), [advanced-object-search-bundle](https://github.com/open-dxp/advanced-object-search-bundle), [object-merger-bundle](https://github.com/open-dxp/object-merger-bundle), [perspective-editor-bundle](https://github.com/open-dxp/perspective-editor-bundle), [number-sequence-generator-bundle](https://github.com/open-dxp/number-sequence-generator-bundle) |
-| Commerce | [ecommerce-framework-bundle](https://github.com/open-dxp/ecommerce-framework-bundle), [payment-provider-unzer-bundle](https://github.com/open-dxp/payment-provider-unzer-bundle), [payment-provider-paypal-smart-payment-button-bundle](https://github.com/open-dxp/payment-provider-paypal-smart-payment-button-bundle) |
-| Content and marketing | [web-to-print-bundle](https://github.com/open-dxp/web-to-print-bundle), [newsletter-bundle](https://github.com/open-dxp/newsletter-bundle), [personalization-bundle](https://github.com/open-dxp/personalization-bundle), [google-marketing-bundle](https://github.com/open-dxp/google-marketing-bundle), [qrcode-bundle](https://github.com/open-dxp/qrcode-bundle) |
-| Search | [opensearch-client-bundle](https://github.com/open-dxp/opensearch-client-bundle), [elasticsearch-client-bundle](https://github.com/open-dxp/elasticsearch-client-bundle) |
-| Development | [test-foundation](https://github.com/open-dxp/test-foundation), [docker-testkit](https://github.com/open-dxp/docker-testkit), [mate-extension](https://github.com/open-dxp/mate-extension), [psalm-plugin](https://github.com/open-dxp/psalm-plugin), [docker](https://github.com/open-dxp/docker), [system-info-bundle](https://github.com/open-dxp/system-info-bundle) |
+### Contribute
 
-## Contribute
-
-Report a bug or suggest an improvement in the [issue tracker](https://github.com/open-dxp/opendxp/issues). Ask
-questions in the [discussions](https://github.com/orgs/open-dxp/discussions). Never report a vulnerability in public.
-Follow the [security policy](https://docs.opendxp.io/security/) instead.
-
-[opendxp.io](https://www.opendxp.io/en) · [LinkedIn](https://www.linkedin.com/company/opendxp/)
+Report a bug or suggest an improvement in the [issue tracker](https://github.com/open-dxp/opendxp/issues). Never report
+a vulnerability in public. Follow the [security policy](https://docs.opendxp.io/security/) instead.
